@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Reflection Journal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F6EF;
+            color: #28483B;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #28483B;
+            color: white;
+            padding: 25px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: #B9D0AE;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 9%;
+            gap: 60px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .subtitle {
+            color: #71836B;
+            letter-spacing: 3px;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 65px;
+            line-height: 1.15;
+            margin-bottom: 25px;
+        }
+
+        .hero-text p {
+            font-size: 20px;
+            line-height: 1.8;
+            color: #586B59;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #28483B;
+            color: white;
+            text-decoration: none;
+            padding: 18px 30px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #71836B;
+        }
+
+        .hero-image {
+            flex: 1;
+            max-width: 450px;
+            height: 480px;
+            border-radius: 160px 160px 15px 15px;
+            overflow: hidden;
+            background-color: #D5E1CE;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .welcome {
+            background-color: #E2E9DC;
+            padding: 65px 15%;
+            text-align: center;
+        }
+
+        .welcome h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .welcome p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #586B59;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #71836B;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                padding: 50px 7%;
+            }
+
+            h1 {
+                font-size: 45px;
+            }
+
+            .hero-image {
+                width: 100%;
+                flex: none;
+                height: 350px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Reflection Journal</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="reflections.html">Weekly Reflections</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <div class="subtitle">
+                LEARNING · EXPLORING · REFLECTING
+            </div>
+
+            <h1>My Personal Reflection Journal</h1>
+
+            <p>
+                A journey of learning, creativity,
+                nature and personal growth.
+            </p>
+
+            <a href="reflections.html" class="button">
+                Explore My Reflections
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="home.jpg" alt="Nature photography">
+        </div>
+
+    </section>
+
+    <section class="welcome">
+
+        <h2>Welcome to My Journal</h2>
+
+        <p>
+            This website is a space for documenting my weekly
+            learning experiences, creative activities and
+            personal reflections. Through this journal,
+            I explore the relationship between nature,
+            society and technology, while reflecting on
+            my academic and personal development.
+        </p>
+
+    </section>
+
+    <footer>
+        © 2026 Personal Reflection Journal
+    </footer>
+
+</body>
+</html>
