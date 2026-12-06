@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 1 - Adoni</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F6EF;
+            color: #28483B;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #28483B;
+            color: white;
+            padding: 25px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: #B9D0AE;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 45px 7% 80px;
+        }
+
+        .back {
+            color: #71836B;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .back:hover {
+            color: #28483B;
+        }
+
+        .heading {
+            text-align: center;
+            padding: 55px 0 45px;
+        }
+
+        .subtitle {
+            color: #71836B;
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .plant {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .topic {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            line-height: 1.5;
+        }
+
+        .reflection {
+            background-color: #FFFFFF;
+            padding: 50px;
+            border-radius: 15px;
+            border-top: 5px solid #8FA68E;
+            box-shadow: 0 5px 20px rgba(40,72,59,0.06);
+        }
+
+        .reflection h2 {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .reflection p {
+            color: #586B59;
+            font-size: 21px;
+            line-height: 1.9;
+        }
+
+        .page-navigation {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 35px;
+        }
+
+        .button {
+            background-color: #28483B;
+            color: white;
+            text-decoration: none;
+            padding: 16px 25px;
+            border-radius: 5px;
+        }
+
+        .button:hover {
+            background-color: #71836B;
+        }
+
+        footer {
+            background-color: #E2E9DC;
+            text-align: center;
+            padding: 30px;
+            color: #71836B;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 48px;
+            }
+
+            .topic {
+                font-size: 26px;
+            }
+
+            .reflection {
+                padding: 25px;
+            }
+
+            .reflection p {
+                font-size: 18px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Reflection Journal</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="reflections.html">Weekly Reflections</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <a href="reflections.html" class="back">
+            ← Back to Weekly Reflections
+        </a>
+
+        <section class="heading">
+
+            <div class="subtitle">
+                MY LEARNING JOURNEY · 01
+            </div>
+
+            <div class="plant">🌱</div>
+
+            <h1>Week 1</h1>
+
+            <h2 class="topic">
+                The Social Construction of Technology
+            </h2>
+
+        </section>
+
+        <article class="reflection">
+
+            <h2>My Reflection</h2>
+
+            <p>
+                Week one really shifted how I see technology.
+                I used to think new media just appears and
+                changes society on its own. The social
+                construction readings pushed back on that.
+                People make, use and reshape digital tools,
+                and those tools also shape us. It sounded
+                obvious at first, but it became the base
+                for everything else.
+            </p>
+
+        </article>
+
+        <div class="page-navigation">
+
+            <a href="week2.html" class="button">
+                Next Week →
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 Adoni · Personal Reflection Journal
+    </footer>
+
+</body>
+</html>
