@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Adoni</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F6EF;
+            color: #28483B;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #28483B;
+            color: white;
+            padding: 25px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: #B9D0AE;
+        }
+
+        .about {
+            padding: 80px 10%;
+            text-align: center;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .subtitle {
+            color: #71836B;
+            letter-spacing: 3px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 65px;
+            margin-bottom: 25px;
+        }
+
+        .plant {
+            font-size: 55px;
+            margin: 25px 0;
+        }
+
+        .about h2 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            margin-bottom: 30px;
+        }
+
+        .about p {
+            font-size: 21px;
+            line-height: 1.9;
+            color: #586B59;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        .interests {
+            background-color: #E2E9DC;
+            padding: 65px 9%;
+            text-align: center;
+        }
+
+        .interests h2 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #F5F6EF;
+            padding: 40px 25px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .emoji {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #586B59;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .journal {
+            padding: 65px 15%;
+            text-align: center;
+        }
+
+        .journal h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            margin-bottom: 25px;
+        }
+
+        .journal p {
+            font-size: 19px;
+            line-height: 1.8;
+            color: #586B59;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #28483B;
+            color: white;
+            text-decoration: none;
+            padding: 16px 30px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+
+        .button:hover {
+            background-color: #71836B;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #71836B;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 45px;
+            }
+
+            .about h2 {
+                font-size: 32px;
+            }
+
+            .about {
+                padding: 50px 7%;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Reflection Journal</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="reflections.html">Weekly Reflections</a>
+        </nav>
+    </header>
+
+    <section class="about">
+
+        <div class="subtitle">
+            A LITTLE ABOUT MYSELF
+        </div>
+
+        <h1>About Me</h1>
+
+        <div class="plant">🌿</div>
+
+        <h2>Hello, I'm Adoni.</h2>
+
+        <p>
+            I am a Digital Media student at the
+            University of Leeds.
+        </p>
+
+        <p>
+            In my free time, I enjoy visiting parks
+            and spending time in nature. Being surrounded
+            by trees, plants and natural landscapes helps
+            me relax and appreciate the small details
+            of everyday life.
+        </p>
+
+        <p>
+            I enjoy exploring the relationship between
+            the natural environment and our daily lives,
+            while discovering new perspectives through
+            my learning experiences.
+        </p>
+
+    </section>
+
+    <section class="interests">
+
+        <h2>My Interests</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">🌳</div>
+                <h3>Visiting Parks</h3>
+                <p>
+                    Exploring green spaces and enjoying
+                    peaceful moments outdoors.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🍃</div>
+                <h3>Connecting with Nature</h3>
+                <p>
+                    Spending time in nature and
+                    appreciating the beauty of the
+                    natural environment.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💻</div>
+                <h3>Digital Media</h3>
+                <p>
+                    Exploring digital technologies,
+                    creativity and new ways of
+                    understanding the world.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="journal">
+
+        <h2>About This Journal</h2>
+
+        <p>
+            This personal reflection journal records
+            my weekly classroom experiences, practical
+            activities and reflections. It provides
+            a space for me to reflect on what I have
+            learned and explore the connections between
+            humans, nature and digital technology.
+        </p>
+
+        <a href="reflections.html" class="button">
+            Explore My Reflections
+        </a>
+
+    </section>
+
+    <footer>
+        © 2026 Adoni · Personal Reflection Journal
+    </footer>
+
+</body>
+</html>
