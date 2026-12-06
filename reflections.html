@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Reflections - Adoni</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F5F6EF;
+            color: #28483B;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #28483B;
+            color: white;
+            padding: 25px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: #B9D0AE;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 75px 10% 45px;
+        }
+
+        .subtitle {
+            color: #71836B;
+            letter-spacing: 3px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 65px;
+            margin-bottom: 25px;
+        }
+
+        .intro p {
+            font-size: 20px;
+            line-height: 1.8;
+            color: #586B59;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .weeks {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 30px 9% 80px;
+            max-width: 1500px;
+            margin: auto;
+        }
+
+        .week-card {
+            background-color: #E2E9DC;
+            padding: 40px 30px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .week-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(40,72,59,0.12);
+        }
+
+        .plant {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .week-card h2 {
+            font-family: Georgia, serif;
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .week-card p {
+            color: #586B59;
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #28483B;
+            color: white;
+            padding: 14px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .button:hover {
+            background-color: #71836B;
+        }
+
+        footer {
+            background-color: #E2E9DC;
+            text-align: center;
+            padding: 30px;
+            color: #71836B;
+            font-size: 14px;
+        }
+
+        @media (max-width: 900px) {
+            .weeks {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            h1 {
+                font-size: 48px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .weeks {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Reflection Journal</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="reflections.html">Weekly Reflections</a>
+        </nav>
+    </header>
+
+    <section class="intro">
+
+        <div class="subtitle">MY LEARNING JOURNEY</div>
+
+        <h1>Weekly Reflections</h1>
+
+        <p>
+            A collection of my weekly learning experiences,
+            creative activities and personal reflections.
+            Through these reflections, I explore the connections
+            between digital media, nature, society and everyday life.
+        </p>
+
+    </section>
+
+    <section class="weeks">
+
+        <div class="week-card">
+            <div class="plant">🌱</div>
+            <h2>Week 1</h2>
+            <p>Learning & Reflection</p>
+            <a href="week1.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🌿</div>
+            <h2>Week 2</h2>
+            <p>Learning & Reflection</p>
+            <a href="week2.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🍃</div>
+            <h2>Week 3</h2>
+            <p>Learning & Reflection</p>
+            <a href="week3.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🌳</div>
+            <h2>Week 4</h2>
+            <p>Learning & Reflection</p>
+            <a href="week4.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🌱</div>
+            <h2>Week 5</h2>
+            <p>Learning & Reflection</p>
+            <a href="week5.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🌿</div>
+            <h2>Week 6</h2>
+            <p>Learning & Reflection</p>
+            <a href="week6.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🍀</div>
+            <h2>Week 7</h2>
+            <p>Learning & Reflection</p>
+            <a href="week7.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🍃</div>
+            <h2>Week 8</h2>
+            <p>Learning & Reflection</p>
+            <a href="week8.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+        <div class="week-card">
+            <div class="plant">🌳</div>
+            <h2>Week 9</h2>
+            <p>Learning & Reflection</p>
+            <a href="week9.html" class="button">
+                Read Reflection →
+            </a>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Adoni · Personal Reflection Journal
+    </footer>
+
+</body>
+</html>
